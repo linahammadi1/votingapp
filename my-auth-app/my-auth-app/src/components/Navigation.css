@@ -1,0 +1,48 @@
+/* ===== NAVIGATION BAR ===== */
+.nav-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 12px 20px;
+  background-color: #1f1f1f; /* Dark top bar */
+  border-bottom: 2px solid #333;
+}
+
+/* ===== LINKS ===== */
+.nav-link {
+  color: #e6e6e6;
+  text-decoration: none;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  background-color: #333;
+  color: #fff;
+}
+
+/* Active link (when route is selected) */
+.nav-link.active {
+  background-color: #4a90e2;
+  color: white;
+}
+
+/* ===== LOGOUT BUTTON ===== */
+.logout-btn {
+  margin-left: auto; /* pushes logout to the right */
+  background: none;
+  border: none;
+  color: #ff4d4d;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.logout-btn:hover {
+  background-color: #662222;
+  color: #fff;
+}

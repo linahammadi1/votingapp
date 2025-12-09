@@ -1,0 +1,67 @@
+/* Welcome.css */
+
+.welcome-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f0f2f5;
+  gap: 40px;
+}
+
+.welcome-sidebar {
+  background: #fff;
+  padding: 32px 24px;
+  border-radius: 10px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 180px;
+  height: fit-content;
+}
+
+.welcome-sidebar-title {
+  font-size: 1.2rem;
+  margin-bottom: 18px;
+  color: #4f46e5;
+  font-weight: bold;
+}
+
+.welcome-nav-button {
+  margin-bottom: 12px;
+  padding: 10px 18px;
+  background: #6366f1;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.welcome-nav-button:hover {
+  background: #4338ca;
+}
+
+.welcome-logout-button {
+  margin-top: 24px;
+  padding: 10px 18px;
+  background: #e4e6ea;
+  color: #333;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  width: 100%;
+}
+
+.welcome-card {
+  background: white;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  text-align: center;
+  min-width: 320px;
+}
