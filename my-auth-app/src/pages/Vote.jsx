@@ -14,7 +14,7 @@ export default function Vote({ userId }) {
 
   const fetchParticipants = async () => {
     try {
-      const res = await axios.get('http://localhost:3000/api/participants');
+      const res = await axios.get('http://localhost:5000/api/participants');
       setParticipants(res.data);
     } catch (err) {
       console.error(err);
@@ -23,7 +23,7 @@ export default function Vote({ userId }) {
 
   const checkUserVote = async () => {
     try {
-      const res = await axios.get(`http://localhost:3000/api/user-vote/${userId}`);
+      const res = await axios.get(`http://localhost:5000/api/user-vote/${userId}`);
       setHasVoted(res.data.hasVoted);
       setUserVote(res.data.vote);
     } catch (err) {
@@ -33,7 +33,7 @@ export default function Vote({ userId }) {
 
   const handleVote = async (participantId) => {
     try {
-      const res = await axios.post('http://localhost:3000/api/vote', {
+      const res = await axios.post('http://localhost:5000/api/vote', {
         userId,
         participantId
       });

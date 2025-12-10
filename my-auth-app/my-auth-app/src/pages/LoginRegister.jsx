@@ -24,7 +24,7 @@ export default function LoginRegister() {
       : { name, email, password }
 
     try {
-      const response = await fetch(`http://localhost:3000/api/auth${endpoint}`, {
+      const response = await fetch(`http://localhost:5000/api/auth${endpoint}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',

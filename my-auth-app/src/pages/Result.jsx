@@ -7,7 +7,7 @@ export default function Result() {
   useEffect(() => {
     const fetchResults = async () => {
       try {
-        const res = await axios.get('http://localhost:3000/api/participants');
+        const res = await axios.get('http://localhost:5000/api/participants');
         setParticipants(res.data);
       } catch (err) {
         console.error(err);
